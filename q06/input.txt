@@ -1,0 +1,2 @@
+Shell scripting is powerful
+Shell scripting is fun and powerful

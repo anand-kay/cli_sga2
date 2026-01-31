@@ -1,0 +1,19 @@
+Command: ./validate_results.sh
+
+Output:
+Students who failed in exactly ONE subject:
+-------------------------------------------
+101, Alice
+103, Charlie
+
+Students who passed in ALL subjects:
+-----------------------------------
+102, Bob
+104, David
+
+Summary:
+--------
+Students failed in exactly one subject: 2
+Students passed in all subjects: 2
+
+Explanation: The script reads the file marks.txt and displays the students who failed exactly one subject, students who passed in all subjects, and the counts of these.

@@ -1,0 +1,13 @@
+Command: ./bg_move.sh data
+
+Output:
+Main script PID: 12361
+Starting background move operations...
+
+Moving one.txt in background (PID: 12363)
+Moving two.txt in background (PID: 12365)
+
+Waiting for all background processes to finish...
+All background move operations completed.
+
+Explanation: The script moves contents in the mentioned folder into a backup folder in background

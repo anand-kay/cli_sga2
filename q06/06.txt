@@ -1,0 +1,11 @@
+Command: ./metrics.sh
+
+Output:
+Text File Metrics
+-----------------
+Longest word           : scripting
+Shortest word          : is
+Average word length    : 5.4
+Total unique words     : 6
+
+Explanation: Reads input.txt file and displays the longest word, shortest word, average word length, and number of unique words.

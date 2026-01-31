@@ -1,0 +1,10 @@
+Commands:
+gcc signal_handling.c
+./a.out
+
+Output:
+Parent PID: 13684
+Parent received SIGTERM (15)
+Parent received SIGINT (2). Exiting gracefully...
+
+Explanation: The parent waits for signals while child processes send SIGTERM and SIGINT after delays. The parent handles each signal differently and exits gracefully on SIGINT.

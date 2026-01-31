@@ -1,0 +1,10 @@
+Command: ./patterns.sh input.txt
+
+Output:
+Processing complete.
+Output files generated:
+  vowels.txt
+  consonants.txt
+  mixed.txt
+
+Explanation: Reads input.txt and writes words containing only vowels into vowels.txt, only consonants into consonants.txt, and both vowels and consonants but starting with a consonant into mixed.txt

@@ -1,0 +1,19 @@
+Command: ./sync.sh dirA dirB
+
+Output:
+Files only in dirA:
+---------------------
+skl.txt
+wrk.txt
+
+Files only in dirB:
+---------------------
+roll.txt
+skate.txt
+
+Files present in both directories (content check):
+--------------------------------------------------
+clg.txt : IDENTICAL
+peru.txt : DIFFERENT
+
+Explanation: Compares files in two directories, lists files present only in dirA, lists files present only in dirB, and for files with the same name in both directories it checks whether contents match or not.

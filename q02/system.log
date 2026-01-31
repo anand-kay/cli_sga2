@@ -1,0 +1,8 @@
+2025-01-12 10:15:22 INFO System started
+2025-01-12 10:15:45 INFO User login successful
+2025-01-12 10:16:01 ERROR Disk not found
+2025-01-12 10:16:30 WARNING High memory usage
+2025-01-12 10:16:45 INFO Scheduled backup started
+2025-01-12 10:17:10 ERROR Network timeout
+2025-01-12 10:17:55 WARNING CPU temperature high
+2025-01-12 10:18:20 INFO Backup completed successfully

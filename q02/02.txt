@@ -1,0 +1,5 @@
+Command: ./log_analyze.sh system.log
+
+Output: Report generated: logsummary_2026-01-31.txt
+
+Explanation: Parses the log file and writes log summary to a text file

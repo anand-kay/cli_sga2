@@ -1,0 +1,8 @@
+john123@gmail.com
+alice@company.com
+bob_smith@yahoo.com
+mark99@abc.com
+john123@gmail.com
+invalid@email
+test@123.com
+hello@world.org

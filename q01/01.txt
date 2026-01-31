@@ -1,0 +1,23 @@
+Command: chmod +x analyze.sh
+Explanation: Adds execute permission to the file
+
+Command: ./analyze.sh ../q01
+Output:
+Directory analysis for: ../q01
+Total files: 2
+Number of .txt files: 1
+Explanation: Displays the total number of files present and the number of .txt files in the directory.
+
+Command: ./analyze.sh 404.txt
+Output: Error: The specified path does not exist.
+Explanation: File 404.txt does not exist
+
+Command: ./analyze.sh ../q01 gxh
+Output: Error: Exactly one argument is required.
+Explanation: Command contains 2 arguments which is wrong
+
+Command: ./analyze.sh 01.txt
+Output:
+File analysis for: 01.txt
+ 20  83 584 01.txt
+Explanation: Displays the number of lines, words, and characters in the file

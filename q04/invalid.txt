@@ -1,0 +1,4 @@
+bob_smith@yahoo.com
+invalid@email
+test@123.com
+hello@world.org

@@ -1,0 +1,18 @@
+Commands:
+gcc zpp.c
+./a.out
+
+Output:
+Parent PID: 13111
+Child PID: 13112 started
+Child PID: 13113 started
+Child PID: 13114 started
+Child PID: 13113 exiting
+Child PID: 13112 exiting
+Child PID: 13114 exiting
+Parent cleaned up child PID: 13112
+Parent cleaned up child PID: 13113
+Parent cleaned up child PID: 13114
+All child processes cleaned. No zombies.
+
+Explanation: The parent creates child processes using fork() and prevents zombies by calling wait() after they terminate. The PID returned by wait() shows which child was cleaned up.

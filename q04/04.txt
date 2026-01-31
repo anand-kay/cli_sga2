@@ -1,0 +1,8 @@
+Command: ./emailcleaner.sh
+
+Output:
+Email processing complete.
+Valid emails saved to valid.txt
+Invalid emails saved to invalid.txt
+
+Explanation: The script reads emails.txt and writes valid emails to valid.txt and invalid emails to invalid.txt
